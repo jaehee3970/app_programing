@@ -1,5 +1,0 @@
-interface:
-  display_name: "🎯 Dart Vibe Coding"
-  short_description: "Build Dart and Flutter code with Effective Dart"
-  brand_color: "#0175C2"
-  default_prompt: "Use $dart-vibe-coding to implement this Dart or Flutter feature."
